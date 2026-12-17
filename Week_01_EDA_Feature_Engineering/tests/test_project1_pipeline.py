@@ -7,12 +7,17 @@ from __future__ import annotations
 
 from contextlib import closing
 import sqlite3
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 
 from project1_eda_experiments import experiment_imputation_comparison
 from project1_ipo_pipeline import (
@@ -25,7 +30,6 @@ from project1_ipo_pipeline import (
     validate_dataframe_contract,
 )
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
 RAW_DATASET = PROJECT_ROOT / "Dataset for Data Analytics.xlsx"
 
 

@@ -1,0 +1,206 @@
+{
+  "eda_summary": {
+    "total_orders": 1200,
+    "unique_customers": 1189,
+    "date_range": [
+      "2023-01-01",
+      "2025-06-30"
+    ],
+    "raw_total_revenue": 1264761.96,
+    "winsorized_total_revenue": 1264371.82,
+    "overall_completion_rate": 0.3883,
+    "by_product": {
+      "Chair": {
+        "orders": 178,
+        "revenue": 195620.11,
+        "avg_order_value": 1098.99,
+        "completion_rate": 0.3596
+      },
+      "Printer": {
+        "orders": 181,
+        "revenue": 195612.61,
+        "avg_order_value": 1080.73,
+        "completion_rate": 0.3923
+      },
+      "Laptop": {
+        "orders": 173,
+        "revenue": 192126.56,
+        "avg_order_value": 1110.56,
+        "completion_rate": 0.3988
+      },
+      "Tablet": {
+        "orders": 179,
+        "revenue": 186568.95,
+        "avg_order_value": 1042.28,
+        "completion_rate": 0.3799
+      },
+      "Monitor": {
+        "orders": 163,
+        "revenue": 175651.41,
+        "avg_order_value": 1077.62,
+        "completion_rate": 0.3865
+      },
+      "Desk": {
+        "orders": 170,
+        "revenue": 167459.93,
+        "avg_order_value": 985.06,
+        "completion_rate": 0.3824
+      },
+      "Phone": {
+        "orders": 156,
+        "revenue": 151722.39,
+        "avg_order_value": 972.58,
+        "completion_rate": 0.4231
+      }
+    },
+    "by_referral": {
+      "Instagram": {
+        "orders": 259,
+        "revenue": 275285.45,
+        "completion_rate": 0.3629
+      },
+      "Email": {
+        "orders": 250,
+        "revenue": 261808.55,
+        "completion_rate": 0.384
+      },
+      "Google": {
+        "orders": 241,
+        "revenue": 250441.48,
+        "completion_rate": 0.3859
+      },
+      "Facebook": {
+        "orders": 228,
+        "revenue": 250410.9,
+        "completion_rate": 0.3991
+      },
+      "Referral": {
+        "orders": 222,
+        "revenue": 226815.58,
+        "completion_rate": 0.4144
+      }
+    }
+  },
+  "imputation_experiment": {
+    "categorical_coupon_code": {
+      "categories": [
+        "FREESHIP",
+        "SAVE10",
+        "WINTER15"
+      ],
+      "known_proportions": {
+        "FREESHIP": 0.3513,
+        "SAVE10": 0.321,
+        "WINTER15": 0.3277
+      },
+      "mode_imputed_proportions": {
+        "FREESHIP": 0.5183,
+        "SAVE10": 0.2383,
+        "WINTER15": 0.2433
+      },
+      "knn_imputed_proportions": {
+        "FREESHIP": 0.3983,
+        "SAVE10": 0.3075,
+        "WINTER15": 0.2942
+      },
+      "mode_tvd": 0.16704,
+      "knn_tvd": 0.04704,
+      "mode_jsd": 0.020581,
+      "knn_jsd": 0.001823
+    },
+    "numeric_masked_total_price": {
+      "masked_pct": 25.92,
+      "true_std": 819.51,
+      "true_skew": 0.8914,
+      "methods": {
+        "Global Mean": {
+          "masked_mae": 663.97,
+          "masked_rmse": 798.15,
+          "std_preservation_ratio": 0.8685,
+          "skew_diff": 0.1461
+        },
+        "Global Median": {
+          "masked_mae": 638.4,
+          "masked_rmse": 826.32,
+          "std_preservation_ratio": 0.8775,
+          "skew_diff": 0.3602
+        },
+        "Group-Wise Median (Product)": {
+          "masked_mae": 660.93,
+          "masked_rmse": 839.91,
+          "std_preservation_ratio": 0.8794,
+          "skew_diff": 0.3052
+        },
+        "KNN (k=5)": {
+          "masked_mae": 181.92,
+          "masked_rmse": 244.05,
+          "std_preservation_ratio": 0.9701,
+          "skew_diff": 0.0096
+        }
+      }
+    }
+  },
+  "vectorization_benchmark": {
+    "rows_benchmarked": 60000,
+    "vectorized_ms": 3.87,
+    "iterrows_ms": 1267.22,
+    "speedup_factor": 327.3
+  },
+  "contracts_and_pit": {
+    "lazy_contract_stress_test": {
+      "injected_defects": 4,
+      "rules_captured_together": 5,
+      "failure_cases": [
+        {
+          "rule": "Quantity >= 1",
+          "failure_cases": 1
+        },
+        {
+          "rule": "UnitPrice > 0",
+          "failure_cases": 1
+        },
+        {
+          "rule": "CartConversionRatio in (0, 1]",
+          "failure_cases": 1
+        },
+        {
+          "rule": "IsCompletedOrder in {0, 1}",
+          "failure_cases": 1
+        },
+        {
+          "rule": "Zero +/-inf numeric values",
+          "failure_cases": 1
+        }
+      ]
+    },
+    "point_in_time_demo": {
+      "sample_customer_id": "C14847",
+      "t1_prior_orders": 0,
+      "t2_prior_orders": 1,
+      "t1_order_id": "ORD200236",
+      "t2_order_id": "ORD200664"
+    },
+    "online_store_lookup_latency_ms": {
+      "mean_ms": 0.038,
+      "p95_ms": 0.036,
+      "sample_order_queried": "ORD200112"
+    }
+  },
+  "collinearity_drops": [
+    {
+      "pair": [
+        "CouponWasMissing",
+        "CouponApplied"
+      ],
+      "abs_corr": 1.0,
+      "kept": "CouponWasMissing",
+      "dropped": "CouponApplied",
+      "reason": "Lower |corr| with IsCompletedOrder (0.0156 vs 0.0156)"
+    }
+  ],
+  "matrix_rank_check": {
+    "continuous_features": 8,
+    "matrix_rank": 8,
+    "is_full_rank": true
+  }
+}

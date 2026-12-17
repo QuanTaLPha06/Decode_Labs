@@ -1,0 +1,88 @@
+{
+  "input_file": "Dataset for Data Analytics.xlsx",
+  "phase1_input_fidelity": {
+    "initial_rows": 1200,
+    "duplicate_rows_removed": 0,
+    "missing_actions": {
+      "CouponCode": "KNN imputation k=5 (25.75% > 20%)"
+    },
+    "outlier_caps": {
+      "Quantity": {
+        "q1": 2.0,
+        "q3": 4.0,
+        "iqr": 2.0,
+        "lower": -1.0,
+        "upper": 7.0,
+        "iqr_outliers_capped": 0,
+        "zscore_gt3_count": 0
+      },
+      "UnitPrice": {
+        "q1": 186.06,
+        "q3": 521.57,
+        "iqr": 335.51,
+        "lower": -317.2,
+        "upper": 1024.83,
+        "iqr_outliers_capped": 0,
+        "zscore_gt3_count": 0
+      },
+      "ItemsInCart": {
+        "q1": 4.0,
+        "q3": 7.0,
+        "iqr": 3.0,
+        "lower": -0.5,
+        "upper": 11.5,
+        "iqr_outliers_capped": 0,
+        "zscore_gt3_count": 0
+      },
+      "TotalPrice": {
+        "q1": 410.52,
+        "q3": 1578.47,
+        "iqr": 1167.95,
+        "lower": -1341.41,
+        "upper": 3330.41,
+        "iqr_outliers_capped": 8,
+        "zscore_gt3_count": 0
+      }
+    },
+    "final_rows": 1200
+  },
+  "phase2_process_engine": {
+    "engineered_features": [
+      "OrderMonth",
+      "OrderDayOfWeek",
+      "IsWeekend",
+      "CartConversionRatio",
+      "PricePerCartItem",
+      "CouponApplied",
+      "IsHighValueOrder",
+      "PriorCustomerOrders",
+      "PriorCustomerSpend",
+      "IsCompletedOrder"
+    ],
+    "dropped_collinear": [
+      {
+        "pair": [
+          "CouponWasMissing",
+          "CouponApplied"
+        ],
+        "abs_corr": 1.0,
+        "kept": "CouponWasMissing",
+        "dropped": "CouponApplied",
+        "reason": "Lower |corr| with IsCompletedOrder (0.0156 vs 0.0156)"
+      }
+    ],
+    "matrix_rank_check": {
+      "continuous_features": 8,
+      "matrix_rank": 8,
+      "is_full_rank": true
+    }
+  },
+  "phase3_contract": {
+    "status": "PASSED",
+    "failure_cases": [],
+    "output_shape": [
+      1200,
+      40
+    ]
+  }
+}

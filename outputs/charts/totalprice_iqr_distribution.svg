@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#132c4e" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#08162b"/>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+  <rect x="16" y="16" width="828" height="388" fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.5" rx="6"/>
+  <text x="40" y="54" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">TotalPrice Distribution & IQR Winsorization Boundary</text>
+  <text x="40" y="78" fill="#94a3b8" font-family="Consolas, monospace" font-size="13">Skew=0.891 | IQR Upper=3330.41 (Caps 8 extremes; |Z|>3 misses all 8)</text>
+
+<line x1="75" y1="355.0" x2="810" y2="355.0" stroke="#1e3a5f" stroke-dasharray="4 4"/>
+<text x="67" y="359.0" text-anchor="end" fill="#94a3b8" font-family="Consolas, monospace" font-size="12">0</text>
+<line x1="75" y1="301.7" x2="810" y2="301.7" stroke="#1e3a5f" stroke-dasharray="4 4"/>
+<text x="67" y="305.7" text-anchor="end" fill="#94a3b8" font-family="Consolas, monospace" font-size="12">40</text>
+<line x1="75" y1="248.5" x2="810" y2="248.5" stroke="#1e3a5f" stroke-dasharray="4 4"/>
+<text x="67" y="252.5" text-anchor="end" fill="#94a3b8" font-family="Consolas, monospace" font-size="12">80</text>
+<line x1="75" y1="195.2" x2="810" y2="195.2" stroke="#1e3a5f" stroke-dasharray="4 4"/>
+<text x="67" y="199.2" text-anchor="end" fill="#94a3b8" font-family="Consolas, monospace" font-size="12">120</text>
+<line x1="75" y1="142.0" x2="810" y2="142.0" stroke="#1e3a5f" stroke-dasharray="4 4"/>
+<text x="67" y="146.0" text-anchor="end" fill="#94a3b8" font-family="Consolas, monospace" font-size="12">160</text>
+<rect x="77.0" y="163.3" width="36.8" height="191.7" fill="#22d3ee" fill-opacity="0.82" rx="2"/>
+<text x="95.4" y="158.3" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">144</text>
+<rect x="117.8" y="158.0" width="36.8" height="197.0" fill="#22d3ee" fill-opacity="0.82" rx="2"/>
+<text x="136.2" y="153.0" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">148</text>
+<rect x="158.7" y="130.0" width="36.8" height="225.0" fill="#22d3ee" fill-opacity="0.82" rx="2"/>
+<text x="177.1" y="125.0" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">169</text>
+<rect x="199.5" y="181.9" width="36.8" height="173.1" fill="#22d3ee" fill-opacity="0.82" rx="2"/>
+<text x="217.9" y="176.9" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">130</text>
+<rect x="240.3" y="225.9" width="36.8" height="129.1" fill="#22d3ee" fill-opacity="0.82" rx="2"/>
+<text x="258.8" y="220.9" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">97</text>
+<rect x="281.2" y="245.8" width="36.8" height="109.2" fill="#22d3ee" fill-opacity="0.82" rx="2"/>
+<text x="299.6" y="240.8" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">82</text>
+<rect x="322.0" y="243.2" width="36.8" height="111.8" fill="#22d3ee" fill-opacity="0.82" rx="2"/>
+<text x="340.4" y="238.2" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">84</text>
+<rect x="362.8" y="287.1" width="36.8" height="67.9" fill="#22d3ee" fill-opacity="0.82" rx="2"/>
+<text x="381.3" y="282.1" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">51</text>
+<rect x="403.7" y="277.8" width="36.8" height="77.2" fill="#22d3ee" fill-opacity="0.82" rx="2"/>
+<text x="422.1" y="272.8" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">58</text>
+<rect x="444.5" y="279.1" width="36.8" height="75.9" fill="#22d3ee" fill-opacity="0.82" rx="2"/>
+<text x="462.9" y="274.1" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">57</text>
+<rect x="485.3" y="300.4" width="36.8" height="54.6" fill="#22d3ee" fill-opacity="0.82" rx="2"/>
+<text x="503.8" y="295.4" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">41</text>
+<rect x="526.2" y="311.1" width="36.8" height="43.9" fill="#22d3ee" fill-opacity="0.82" rx="2"/>
+<text x="544.6" y="306.1" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">33</text>
+<rect x="567.0" y="311.1" width="36.8" height="43.9" fill="#22d3ee" fill-opacity="0.82" rx="2"/>
+<text x="585.4" y="306.1" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">33</text>
+<rect x="607.8" y="312.4" width="36.8" height="42.6" fill="#22d3ee" fill-opacity="0.82" rx="2"/>
+<text x="626.2" y="307.4" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">32</text>
+<rect x="648.7" y="345.7" width="36.8" height="9.3" fill="#22d3ee" fill-opacity="0.82" rx="2"/>
+<text x="667.1" y="340.7" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">7</text>
+<rect x="689.5" y="336.4" width="36.8" height="18.6" fill="#22d3ee" fill-opacity="0.82" rx="2"/>
+<text x="707.9" y="331.4" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">14</text>
+<rect x="730.3" y="329.7" width="36.8" height="25.3" fill="#f43f5e" fill-opacity="0.82" rx="2"/>
+<text x="748.8" y="324.7" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">19</text>
+<rect x="771.2" y="353.7" width="36.8" height="1.3" fill="#f43f5e" fill-opacity="0.82" rx="2"/>
+<text x="789.6" y="348.7" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">1</text>
+<text x="75.0" y="378" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">$0</text>
+<text x="197.5" y="378" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">$600</text>
+<text x="320.0" y="378" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">$1200</text>
+<text x="442.5" y="378" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">$1800</text>
+<text x="565.0" y="378" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">$2400</text>
+<text x="687.5" y="378" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">$3000</text>
+<text x="810.0" y="378" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">$3600</text>
+<line x1="755.0" y1="115" x2="755.0" y2="355" stroke="#facc15" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="747.0" y="132" text-anchor="end" fill="#facc15" font-family="Consolas, monospace" font-size="12" font-weight="700">IQR Cap = 3330.41</text>
+</svg>

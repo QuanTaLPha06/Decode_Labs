@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#132c4e" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#08162b"/>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+  <rect x="16" y="16" width="828" height="268" fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.5" rx="6"/>
+  <text x="40" y="54" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Vectorized SIMD Engine vs. Procedural iterrows() (60,000 Rows)</text>
+  <text x="40" y="78" fill="#94a3b8" font-family="Consolas, monospace" font-size="13">Speedup: 327.3x faster via block-allocated C-level NumPy/Pandas ops</text>
+
+<text x="210" y="152" text-anchor="end" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600">Python iterrows()</text>
+<rect x="225" y="130" width="540.0" height="34" fill="#f43f5e" fill-opacity="0.88" rx="4"/>
+<text x="777.0" y="152" fill="#f43f5e" font-family="Consolas, monospace" font-size="14" font-weight="700">1,267.22 ms</text>
+<text x="210" y="222" text-anchor="end" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600">Vectorized NumPy/Pandas</text>
+<rect x="225" y="200" width="4.0" height="34" fill="#22d3ee" fill-opacity="0.88" rx="4"/>
+<text x="241.0" y="222" fill="#22d3ee" font-family="Consolas, monospace" font-size="14" font-weight="700">3.87 ms</text>
+</svg>

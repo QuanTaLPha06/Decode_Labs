@@ -1,0 +1,253 @@
+{
+  "dataset": {
+    "source": "generated:reviews_data.csv",
+    "total_reviews": 2400,
+    "positive_count": 1200,
+    "negative_count": 1200,
+    "train_count": 1920,
+    "test_count": 480
+  },
+  "preprocessing_safeguards": {
+    "stopword_trap_input": "I am not happy.",
+    "tokens_without_negation_guard": [
+      "happy"
+    ],
+    "tokens_with_negation_guard": [
+      "not",
+      "happy"
+    ],
+    "lemma_went_default_noun": "went",
+    "lemma_went_with_verb_pos": "go"
+  },
+  "vectorization": {
+    "is_csr_sparse": true,
+    "unigram_vocab_size": 104,
+    "bigram_vocab_size": 375,
+    "train_matrix_shape": [
+      1920,
+      375
+    ],
+    "non_zero_entries": 36426,
+    "sparsity_pct": 94.94,
+    "csr_bytes": 444796,
+    "dense_float64_bytes": 5760000,
+    "memory_reduction_factor": 12.9
+  },
+  "laplace_smoothing_check": {
+    "laplace_alpha_1_prob_pos": 0.0846,
+    "near_zero_alpha_prob_pos": 0.0575
+  },
+  "imbalanced_bayes_comparison": {
+    "imbalanced_positive_pct": 95.01,
+    "multinomial_nb_neg_recall": 1.0,
+    "complement_nb_neg_recall": 1.0,
+    "multinomial_nb_metrics": {
+      "accuracy": 0.9802,
+      "precision": 1.0,
+      "recall": 0.9792,
+      "f1_score": 0.9895,
+      "confusion_matrix": {
+        "tn": 13,
+        "fp": 0,
+        "fn": 5,
+        "tp": 235
+      },
+      "roc_auc": 0.9889
+    },
+    "complement_nb_metrics": {
+      "accuracy": 0.9802,
+      "precision": 1.0,
+      "recall": 0.9792,
+      "f1_score": 0.9895,
+      "confusion_matrix": {
+        "tn": 13,
+        "fp": 0,
+        "fn": 5,
+        "tp": 235
+      },
+      "roc_auc": 0.9889
+    }
+  },
+  "models": {
+    "MultinomialNB_Unigram": {
+      "accuracy": 0.9833,
+      "precision": 0.9833,
+      "recall": 0.9833,
+      "f1_score": 0.9833,
+      "confusion_matrix": {
+        "tn": 236,
+        "fp": 4,
+        "fn": 4,
+        "tp": 236
+      },
+      "roc_auc": 0.9875
+    },
+    "MultinomialNB_Bigram": {
+      "accuracy": 0.9833,
+      "precision": 0.9833,
+      "recall": 0.9833,
+      "f1_score": 0.9833,
+      "confusion_matrix": {
+        "tn": 236,
+        "fp": 4,
+        "fn": 4,
+        "tp": 236
+      },
+      "roc_auc": 0.988
+    },
+    "ComplementNB_Bigram": {
+      "accuracy": 0.9833,
+      "precision": 0.9833,
+      "recall": 0.9833,
+      "f1_score": 0.9833,
+      "confusion_matrix": {
+        "tn": 236,
+        "fp": 4,
+        "fn": 4,
+        "tp": 236
+      },
+      "roc_auc": 0.988
+    },
+    "LinearSVC_Bigram": {
+      "accuracy": 0.9833,
+      "precision": 0.9833,
+      "recall": 0.9833,
+      "f1_score": 0.9833,
+      "confusion_matrix": {
+        "tn": 236,
+        "fp": 4,
+        "fn": 4,
+        "tp": 236
+      },
+      "roc_auc": 0.9861
+    }
+  },
+  "top_informative_tokens": {
+    "positive": [
+      {
+        "term": "no",
+        "weight": 0.5264
+      },
+      {
+        "term": "build quality",
+        "weight": 0.4377
+      },
+      {
+        "term": "button feel",
+        "weight": 0.4377
+      },
+      {
+        "term": "button",
+        "weight": 0.4377
+      },
+      {
+        "term": "cheap",
+        "weight": 0.4377
+      },
+      {
+        "term": "crisp",
+        "weight": 0.4377
+      },
+      {
+        "term": "not cheap",
+        "weight": 0.4377
+      },
+      {
+        "term": "cheap look",
+        "weight": 0.4377
+      },
+      {
+        "term": "look button",
+        "weight": 0.4377
+      },
+      {
+        "term": "feel crisp",
+        "weight": 0.4377
+      },
+      {
+        "term": "expect much",
+        "weight": 0.4012
+      },
+      {
+        "term": "not expect",
+        "weight": 0.4012
+      }
+    ],
+    "negative": [
+      {
+        "term": "not",
+        "weight": -0.7687
+      },
+      {
+        "term": "not good",
+        "weight": -0.6656
+      },
+      {
+        "term": "good",
+        "weight": -0.4441
+      },
+      {
+        "term": "charge",
+        "weight": -0.4229
+      },
+      {
+        "term": "four",
+        "weight": -0.4229
+      },
+      {
+        "term": "charge four",
+        "weight": -0.4229
+      },
+      {
+        "term": "stop charge",
+        "weight": -0.4229
+      },
+      {
+        "term": "stop",
+        "weight": -0.4229
+      },
+      {
+        "term": "not happy",
+        "weight": -0.4229
+      },
+      {
+        "term": "four day",
+        "weight": -0.4229
+      },
+      {
+        "term": "expect good",
+        "weight": -0.4212
+      },
+      {
+        "term": "not worth",
+        "weight": -0.4212
+      }
+    ]
+  },
+  "sample_inference": [
+    {
+      "raw_review": "This product is TERRIBLE!!! <br> Do not buy.",
+      "cleaned_tokens": "product terrible not buy",
+      "svm_prediction": "Negative",
+      "nb_prob_positive": 0.0157
+    },
+    {
+      "raw_review": "I am not happy with the battery life.",
+      "cleaned_tokens": "not happy battery life",
+      "svm_prediction": "Negative",
+      "nb_prob_positive": 0.1121
+    },
+    {
+      "raw_review": "Not bad at all, went above expectations!",
+      "cleaned_tokens": "not bad go expectation",
+      "svm_prediction": "Positive",
+      "nb_prob_positive": 0.9937
+    },
+    {
+      "raw_review": "Not good, stopped working after three days.",
+      "cleaned_tokens": "not good stop work three day",
+      "svm_prediction": "Negative",
+      "nb_prob_positive": 0.4592
+    }
+  ]
+}
